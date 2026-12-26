@@ -251,8 +251,8 @@ CHROMIUM_PATH=/path/to/chromium npm run test:e2e   # or let Playwright download 
 ## Deploying
 
 Any static host works; the build uses relative paths. The included GitHub Actions workflow
-(`.github/workflows/pages.yml`) deploys `dist/` to GitHub Pages on every push to `main`; enable Pages with
-"GitHub Actions" as the source in the repository settings.
+(`.github/workflows/pages.yml`) deploys `dist/` to GitHub Pages on every push to `main`. If Pages
+is not on yet, pick the `gh-pages` branch as its source in the repository settings.
 
 ## Licence and credits
 
