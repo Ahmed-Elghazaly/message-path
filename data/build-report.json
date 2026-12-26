@@ -1,0 +1,1032 @@
+{
+  "inputs": {
+    "open-undersea-cable-map/cable-geo.json": "0cfca621aa2c4eb9e111d3ccb4f26f53462c87f8872df7ee639db3ceeaa000f9",
+    "open-undersea-cable-map/landing-point-geo.json": "c01d94947316b616f0bfaf6326f4bec424c9d7b5480eeb617a885f6bd4ec8aef",
+    "open-undersea-cable-map/cables.json": "7b63a17f32f77bd3eb217591c227791885a3ba77257c918aef63fea5d230b952",
+    "natural-earth/ne_50m_land.geojson": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+  },
+  "cablesInSource": 521,
+  "cablesUsed": 519,
+  "cablesSkipped": [
+    {
+      "id": "darwin-jakarta-singapore-cable-djsc",
+      "reason": "fewer than two known landing points (1)"
+    },
+    {
+      "id": "sednalink-fibre",
+      "reason": "fewer than two known landing points (1)"
+    }
+  ],
+  "landingSnapKm": {
+    "max": 26.64110750198069,
+    "over5": [
+      {
+        "cable": "asia-america-gateway-aag-cable-system",
+        "landing": "la-union-philippines",
+        "km": 8.2
+      },
+      {
+        "cable": "b2js-jakarta-bangka-batam-singapore-cable-system",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "batam-dumai-melaka-bdm-cable-system",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "batam-singapore-cable-system-bscs",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "bay-of-bengal-gateway-bbg",
+        "landing": "barka-oman",
+        "km": 22.9
+      },
+      {
+        "cable": "blue",
+        "landing": "golfo-aranci-italy",
+        "km": 11.9
+      },
+      {
+        "cable": "caribbean-bermuda-u-s-cbus",
+        "landing": "st-davids-bermuda",
+        "km": 6.7
+      },
+      {
+        "cable": "flag-europe-asia-fea",
+        "landing": "aqaba-jordan",
+        "km": 5.5
+      },
+      {
+        "cable": "gemini-bermuda",
+        "landing": "st-davids-bermuda",
+        "km": 8.1
+      },
+      {
+        "cable": "indigo-west",
+        "landing": "tuas-singapore",
+        "km": 23.5
+      },
+      {
+        "cable": "indonesia-global-gateway-igg-system",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "jakarta-bangka-bintan-batam-singapore-b3js",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "jasuka",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "matrix-cable-system",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "middle-east-north-africa-mena-cable-systemgulf-bridge-international",
+        "landing": "djibouti-city-djibouti",
+        "km": 26.6
+      },
+      {
+        "cable": "moratelindo-international-cable-system-1-mic-1",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "palapa-ring-west",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "pgascom",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "seamewe-6",
+        "landing": "mumbai-india",
+        "km": 11.8
+      },
+      {
+        "cable": "seax-1",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      },
+      {
+        "cable": "taba-aqaba",
+        "landing": "aqaba-jordan",
+        "km": 5.5
+      },
+      {
+        "cable": "thailand-indonesia-singapore-tis",
+        "landing": "batam-indonesia",
+        "km": 9.7
+      }
+    ]
+  },
+  "gapsClosed": [
+    {
+      "cable": "africa-1",
+      "km": 12.3
+    },
+    {
+      "cable": "africa-coast-to-europe-ace",
+      "km": 25
+    },
+    {
+      "cable": "alba-1",
+      "km": 14.2
+    },
+    {
+      "cable": "apollo",
+      "km": 57.5
+    },
+    {
+      "cable": "aqualink",
+      "km": 19.2
+    },
+    {
+      "cable": "aqualink",
+      "km": 20.3
+    },
+    {
+      "cable": "aqualink",
+      "km": 7.8
+    },
+    {
+      "cable": "asia-africa-europe-1-aae-1",
+      "km": 50.7
+    },
+    {
+      "cable": "asia-submarine-cable-express-asecahaya-malaysia",
+      "km": 7.5
+    },
+    {
+      "cable": "au-aleutian",
+      "km": 6.8
+    },
+    {
+      "cable": "bay-of-bengal-gateway-bbg",
+      "km": 34.4
+    },
+    {
+      "cable": "caribbean-regional-communications-infrastructure-program-carcip",
+      "km": 16.6
+    },
+    {
+      "cable": "carnival-submarine-network-1-csn-1",
+      "km": 58.6
+    },
+    {
+      "cable": "colombian-festoon",
+      "km": 37.2
+    },
+    {
+      "cable": "cross-straits-cable-network",
+      "km": 2.9
+    },
+    {
+      "cable": "flag-atlantic-1-fa-1",
+      "km": 19.2
+    },
+    {
+      "cable": "hawaiki-nui",
+      "km": 3.1
+    },
+    {
+      "cable": "hics-hawaii-inter-island-cable-system",
+      "km": 44.4
+    },
+    {
+      "cable": "hifn-hawaii-island-fibre-network",
+      "km": 58.1
+    },
+    {
+      "cable": "high-capacity-undersea-guernsey-optical-fibre-hugo",
+      "km": 9.3
+    },
+    {
+      "cable": "ingrid",
+      "km": 13.3
+    },
+    {
+      "cable": "kattegat-2",
+      "km": 14.7
+    },
+    {
+      "cable": "mataram-kupang-cable-system-mkcs",
+      "km": 37.1
+    },
+    {
+      "cable": "pacific-caribbean-cable-system-pccs",
+      "km": 57.9
+    },
+    {
+      "cable": "pan-european-crossing-uk-ireland",
+      "km": 27.5
+    },
+    {
+      "cable": "paniolo-cable-network",
+      "km": 36.6
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 7
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 23.7
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 18.9
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 26.2
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 39
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 39.1
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 45.7
+    },
+    {
+      "cable": "philippine-domestic-submarine-cable-network-pdscn",
+      "km": 51.6
+    },
+    {
+      "cable": "quintillion-subsea-cable-network",
+      "km": 47.2
+    },
+    {
+      "cable": "seamewe-3",
+      "km": 32.5
+    },
+    {
+      "cable": "seamewe-4",
+      "km": 33.6
+    },
+    {
+      "cable": "southern-cross-cable-network-sccn",
+      "km": 4.2
+    },
+    {
+      "cable": "southern-cross-cable-network-sccn",
+      "km": 12.9
+    },
+    {
+      "cable": "terra-sw",
+      "km": 17.4
+    },
+    {
+      "cable": "terra-sw",
+      "km": 21.8
+    },
+    {
+      "cable": "thetis",
+      "km": 4.1
+    },
+    {
+      "cable": "thetis",
+      "km": 8
+    },
+    {
+      "cable": "thetis",
+      "km": 4.6
+    },
+    {
+      "cable": "thetis",
+      "km": 14.1
+    },
+    {
+      "cable": "thetis",
+      "km": 15.7
+    },
+    {
+      "cable": "thetis",
+      "km": 13.3
+    },
+    {
+      "cable": "thetis",
+      "km": 58.5
+    },
+    {
+      "cable": "unitel-north-submarine-cable-unsc",
+      "km": 25.7
+    },
+    {
+      "cable": "west-africa-cable-system-wacs",
+      "km": 24.2
+    }
+  ],
+  "disconnected": [
+    {
+      "cable": "africa-coast-to-europe-ace",
+      "landing": "lp:nouakchott-mauritania"
+    },
+    {
+      "cable": "america-movil-submarine-cable-system-1-amx-1",
+      "landing": "lp:cartagena-colombia"
+    },
+    {
+      "cable": "america-movil-submarine-cable-system-1-amx-1",
+      "landing": "lp:schooner-bight-colombia"
+    },
+    {
+      "cable": "america-movil-submarine-cable-system-1-amx-1",
+      "landing": "lp:puerto-barrios-guatemala"
+    },
+    {
+      "cable": "america-movil-submarine-cable-system-1-amx-1",
+      "landing": "lp:cancn-mexico"
+    },
+    {
+      "cable": "america-movil-submarine-cable-system-1-amx-1",
+      "landing": "lp:hollywood-fl-united-states"
+    },
+    {
+      "cable": "aqualink",
+      "landing": "lp:auckland-new-zealand"
+    },
+    {
+      "cable": "aqualink",
+      "landing": "lp:new-plymouth-new-zealand"
+    },
+    {
+      "cable": "aqualink",
+      "landing": "lp:raglan-new-zealand"
+    },
+    {
+      "cable": "avassa",
+      "landing": "lp:mutsamudu-comoros"
+    },
+    {
+      "cable": "avassa",
+      "landing": "lp:mamoudzou-mayotte"
+    },
+    {
+      "cable": "biznet-nusantara-cable-system-1-bncs-1",
+      "landing": "lp:muntok-indonesia"
+    },
+    {
+      "cable": "biznet-nusantara-cable-system-1-bncs-1",
+      "landing": "lp:sungsang-indonesia"
+    },
+    {
+      "cable": "boracay-palawan-submarine-cable-system-bpscs",
+      "landing": "lp:boracay-philippines"
+    },
+    {
+      "cable": "boracay-palawan-submarine-cable-system-bpscs",
+      "landing": "lp:caticlan-philippines"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:achnaba-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:aikerness-bay-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardbeg-point-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardgour-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardmair-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardnacross-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardneil-bay-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardvasar-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ardyne-point-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:bay-of-tuquoy-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:blackwaterfoot-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:branahuie-bay-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:calgary-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:corran-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:corrie-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:craighouse-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:down-craig-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:duart-bay-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:dunvegan-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:feolin-ferry-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ganavan-bay-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:glenbarr-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:kilchatten-bay-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:kilchoan-ferry-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:lagavulin-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:largs-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:leverburgh-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:lochmaddy-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:mallaigvaig-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:ormsary-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:otter-ferry-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:port-askaig-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:portachur-point-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:sandwick-village-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:scarinish-united-kingdom"
+    },
+    {
+      "cable": "bt-highlands-and-islands-submarine-cable-system",
+      "landing": "lp:tobermory-united-kingdom"
+    },
+    {
+      "cable": "bt-north-sea",
+      "landing": "lp:callantsoog-netherlands"
+    },
+    {
+      "cable": "bt-north-sea",
+      "landing": "lp:winterton-on-sea-united-kingdom"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:baclayon-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:bacong-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:bogo-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:buenavista-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:cagayan-de-oro-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:leganes-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:masbate-city-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:naga-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:ormoc-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:pasacao-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:san-carlos-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:tagbilaran-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:talisay-city-philippines"
+    },
+    {
+      "cable": "converge-domestic-submarine-cable-network-cdscn",
+      "landing": "lp:toledo-philippines"
+    },
+    {
+      "cable": "falcon",
+      "landing": "lp:trivendrum-india"
+    },
+    {
+      "cable": "falcon",
+      "landing": "lp:male-maldives"
+    },
+    {
+      "cable": "falcon",
+      "landing": "lp:colombo-sri-lanka"
+    },
+    {
+      "cable": "fibralink",
+      "landing": "lp:montego-bay-jamaica"
+    },
+    {
+      "cable": "fibralink",
+      "landing": "lp:ocho-rios-jamaica"
+    },
+    {
+      "cable": "hdr2",
+      "landing": "lp:codroy-nl-canada"
+    },
+    {
+      "cable": "hdr2",
+      "landing": "lp:dingwall-ns-canada"
+    },
+    {
+      "cable": "jaka2ladema",
+      "landing": "lp:beculuk-indonesia"
+    },
+    {
+      "cable": "jaka2ladema",
+      "landing": "lp:denpasar-indonesia"
+    },
+    {
+      "cable": "jaka2ladema",
+      "landing": "lp:gianyar-indonesia"
+    },
+    {
+      "cable": "jaka2ladema",
+      "landing": "lp:mataram-indonesia"
+    },
+    {
+      "cable": "jaka2ladema",
+      "landing": "lp:sangata-indonesia"
+    },
+    {
+      "cable": "jaka2ladema",
+      "landing": "lp:toweli-indonesia"
+    },
+    {
+      "cable": "janna",
+      "landing": "lp:civitavecchia-italy"
+    },
+    {
+      "cable": "janna",
+      "landing": "lp:olbia-italy"
+    },
+    {
+      "cable": "palapa-ring-east",
+      "landing": "lp:baa-indonesia"
+    },
+    {
+      "cable": "palapa-ring-east",
+      "landing": "lp:kupang-indonesia"
+    },
+    {
+      "cable": "palapa-ring-east",
+      "landing": "lp:seba-indonesia"
+    },
+    {
+      "cable": "palapa-ring-east",
+      "landing": "lp:waingapu-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:bangga-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:baubau-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:buranga-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:kendari-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:lakudo-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:luwuk-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:raha-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:salakan-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:sanana-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:sofifi-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:taliabu-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:terante-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:tidore-indonesia"
+    },
+    {
+      "cable": "palapa-ring-middle",
+      "landing": "lp:wawonii-indonesia"
+    },
+    {
+      "cable": "paniolo-cable-network",
+      "landing": "lp:kekaha-hi-united-states"
+    },
+    {
+      "cable": "paniolo-cable-network",
+      "landing": "lp:makaha-hi-united-states"
+    },
+    {
+      "cable": "pldt-domestic-fiber-optic-network-dfon",
+      "landing": "lp:calbayog-philippines"
+    },
+    {
+      "cable": "pldt-domestic-fiber-optic-network-dfon",
+      "landing": "lp:legazpi-city-philippines"
+    },
+    {
+      "cable": "pldt-domestic-fiber-optic-network-dfon",
+      "landing": "lp:masbate-city-philippines"
+    },
+    {
+      "cable": "pldt-domestic-fiber-optic-network-dfon",
+      "landing": "lp:nasugbu-philippines"
+    },
+    {
+      "cable": "pldt-domestic-fiber-optic-network-dfon",
+      "landing": "lp:pinamalayan-philippines"
+    },
+    {
+      "cable": "pldt-domestic-fiber-optic-network-dfon",
+      "landing": "lp:roxas-city-philippines"
+    },
+    {
+      "cable": "sape-labuanbajo-ende-kupang-cable-systems",
+      "landing": "lp:labuan-bajo-indonesia"
+    },
+    {
+      "cable": "sape-labuanbajo-ende-kupang-cable-systems",
+      "landing": "lp:sape-indonesia"
+    },
+    {
+      "cable": "sjjk",
+      "landing": "lp:anyer-indonesia"
+    },
+    {
+      "cable": "sjjk",
+      "landing": "lp:kalianda-indonesia"
+    },
+    {
+      "cable": "south-america-1-sam-1",
+      "landing": "lp:arica-chile"
+    },
+    {
+      "cable": "south-america-1-sam-1",
+      "landing": "lp:valparaso-chile"
+    },
+    {
+      "cable": "south-america-1-sam-1",
+      "landing": "lp:punta-carnero-ecuador"
+    },
+    {
+      "cable": "south-america-1-sam-1",
+      "landing": "lp:puerto-san-jose-guatemala"
+    },
+    {
+      "cable": "south-america-1-sam-1",
+      "landing": "lp:lurin-peru"
+    },
+    {
+      "cable": "south-america-1-sam-1",
+      "landing": "lp:mancora-peru"
+    },
+    {
+      "cable": "south-american-crossing-sac",
+      "landing": "lp:valparaso-chile"
+    },
+    {
+      "cable": "south-american-crossing-sac",
+      "landing": "lp:buenaventura-colombia"
+    },
+    {
+      "cable": "south-american-crossing-sac",
+      "landing": "lp:fort-amador-panama"
+    },
+    {
+      "cable": "south-american-crossing-sac",
+      "landing": "lp:lurin-peru"
+    },
+    {
+      "cable": "thetis",
+      "landing": "lp:aetos-greece"
+    },
+    {
+      "cable": "thetis",
+      "landing": "lp:kavos-greece"
+    },
+    {
+      "cable": "thetis",
+      "landing": "lp:kontokali-greece"
+    },
+    {
+      "cable": "thetis",
+      "landing": "lp:plataria-greece"
+    },
+    {
+      "cable": "transcan-2",
+      "landing": "lp:arrecife-canary-islands-spain"
+    },
+    {
+      "cable": "transcan-2",
+      "landing": "lp:puerto-del-rosario-canary-islands-spain"
+    }
+  ],
+  "scale": {
+    "applied": 453,
+    "missingLength": [
+      "aqualink",
+      "bt-north-sea",
+      "cabo-verde-telecom-domestic-submarine-cable-phase-1",
+      "cabo-verde-telecom-domestic-submarine-cable-phase-2",
+      "cabo-verde-telecom-domestic-submarine-cable-phase-3",
+      "channel-islands-9-liberty-submarine-cable",
+      "columbus-iii-azores-portugal",
+      "comoros-domestic-cable-system",
+      "denmark-sweden-18",
+      "e-llan",
+      "eastern-light",
+      "energinet-laeso-varberg",
+      "energinet-lyngsa-laeso",
+      "equiano",
+      "germany-denmark-3",
+      "gondwana-2picot-2",
+      "hdr1",
+      "hdr2",
+      "ip-only-denmark-sweden",
+      "isles-of-scilly-cable",
+      "jerry-newton",
+      "jscfs",
+      "kattittuq-nunavut-fibre-link",
+      "la-gomera-el-hierro",
+      "mariana-guam-cable",
+      "miyazaki-okinawa-cable-moc",
+      "picot-1",
+      "tenerife-la-palma",
+      "terra-sw",
+      "topaz",
+      "tverrlinken",
+      "ulysses-2",
+      "zeus"
+    ],
+    "outOfRange": [
+      {
+        "id": "africa-1",
+        "ratio": 0.74
+      },
+      {
+        "id": "alaska-united-southeast-au-se",
+        "ratio": 0.65
+      },
+      {
+        "id": "b2js-jakarta-bangka-batam-singapore-cable-system",
+        "ratio": 0.74
+      },
+      {
+        "id": "batam-rengit-cable-system-brcs",
+        "ratio": 0.5
+      },
+      {
+        "id": "berytar",
+        "ratio": 0.72
+      },
+      {
+        "id": "biznet-nusantara-cable-system-1-bncs-1",
+        "ratio": 9.14
+      },
+      {
+        "id": "bt-mt-1",
+        "ratio": 0.38
+      },
+      {
+        "id": "canalink",
+        "ratio": 0.56
+      },
+      {
+        "id": "candalta",
+        "ratio": 0.71
+      },
+      {
+        "id": "crosslake-fibre",
+        "ratio": 0.59
+      },
+      {
+        "id": "denmark-sweden-16",
+        "ratio": 0.31
+      },
+      {
+        "id": "elektra-globalconnect-1-gc1",
+        "ratio": 0.74
+      },
+      {
+        "id": "globalconnect-kpn",
+        "ratio": 0.64
+      },
+      {
+        "id": "ixchel",
+        "ratio": 0.64
+      },
+      {
+        "id": "jasuka",
+        "ratio": 2.21
+      },
+      {
+        "id": "kattegat-2",
+        "ratio": 0.47
+      },
+      {
+        "id": "omranepeg-cable-system",
+        "ratio": 0.64
+      },
+      {
+        "id": "persona",
+        "ratio": 2.08
+      },
+      {
+        "id": "pishgaman-oman-iran-poi-network",
+        "ratio": 0.7
+      },
+      {
+        "id": "pldt-domestic-fiber-optic-network-dfon",
+        "ratio": 5.59
+      },
+      {
+        "id": "png-lng",
+        "ratio": 0.5
+      },
+      {
+        "id": "poseidon",
+        "ratio": 5.82
+      },
+      {
+        "id": "qatar-u-a-e-submarine-cable-system",
+        "ratio": 0.28
+      },
+      {
+        "id": "scandinavian-ring-north",
+        "ratio": 0.25
+      },
+      {
+        "id": "scandinavian-ring-south",
+        "ratio": 0.63
+      },
+      {
+        "id": "sir-abu-nuayr-cable",
+        "ratio": 0.62
+      },
+      {
+        "id": "skagerrak-4",
+        "ratio": 0.62
+      },
+      {
+        "id": "strategic-evolution-underwater-link-seul",
+        "ratio": 0.72
+      },
+      {
+        "id": "subcan-link-2",
+        "ratio": 0.66
+      },
+      {
+        "id": "sumatera-bangka-cable-system-sbcs",
+        "ratio": 0.42
+      },
+      {
+        "id": "sweden-estonia-ee-s-1",
+        "ratio": 0.65
+      },
+      {
+        "id": "sweden-finland-link-sfl",
+        "ratio": 2.15
+      },
+      {
+        "id": "wall-li",
+        "ratio": 0.59
+      }
+    ]
+  },
+  "land": {
+    "access": 543,
+    "local": 1667,
+    "backbone": 50,
+    "rejectedBackbone": [],
+    "hubsWithoutAccess": [
+      "hub:delhi"
+    ]
+  }
+}

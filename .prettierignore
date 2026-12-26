@@ -1,0 +1,11 @@
+dist
+dist-demo
+coverage
+node_modules
+test-results
+playwright-report
+src/data/network.json
+src/data/land.json
+data/source
+data/build-report.json
+scripts/restore-fields.html
